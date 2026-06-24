@@ -289,3 +289,20 @@ MIT.
 Developed by **shurik_pronkin** as part of a Soviet-animation film
 restoration pipeline. Debugging and calibration carried out
 interactively against hard material ("Заколдованный мальчик", 1955).
+
+## Scene review & vector detector
+
+The [`scenes-review/`](scenes-review/) folder adds tools that consume the
+`scenes.txt` SCDetectEOD produces:
+
+- **a review table** (`scenes_review.py`) — inspect and correct the boundary
+  list by hand (before/after frame pairs, add / remove / move, atomic save);
+- **an embedding detector** (`fade_lora.py`) — finds the cuts SCDetectEOD
+  **misses** (fades, dark transitions), flags **misplaced** boundaries, and
+  highlights likely **false positives**, using DINOv2 image embeddings
+  (content change) — a signal that complements SCDetectEOD's histogram/SSIM
+  (brightness) one.
+
+SCDetectEOD stays the cheap base over the whole film; the vector layer works on
+its remainder, through the same `scenes.txt`. See
+[`scenes-review/README.md`](scenes-review/README.md).

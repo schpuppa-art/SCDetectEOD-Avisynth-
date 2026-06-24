@@ -1,0 +1,9 @@
+262  # dHistY=582 dHistUV=31 dMeanY=2 meanY=23 varY=13 edge=18 ssim=470 ncc=451 t_ratio=564
+2075  # dHistY=888 dHistUV=94 dMeanY=23 meanY=64 varY=59 edge=44 ssim=25 ncc=16 t_ratio=980
+2411  # dHistY=958 dHistUV=312 dMeanY=56 meanY=122 varY=102 edge=35 ssim=338 ncc=477 t_ratio=1730
+3125  # dHistY=854 dHistUV=144 dMeanY=23 meanY=49 varY=44 edge=34 ssim=413 ncc=444 t_ratio=829
+3362  # dHistY=851 dHistUV=116 dMeanY=19 meanY=66 varY=52 edge=38 ssim=429 ncc=454 t_ratio=1053
+5607  # dHistY=851 dHistUV=297 dMeanY=22 meanY=49 varY=43 edge=35 ssim=436 ncc=471 t_ratio=937
+5910  # dHistY=828 dHistUV=25 dMeanY=22 meanY=73 varY=54 edge=39 ssim=420 ncc=442 t_ratio=1136
+6798  # dHistY=1088 dHistUV=3 dMeanY=32 meanY=53 varY=46 edge=36 ssim=524 ncc=592 t_ratio=1027
+

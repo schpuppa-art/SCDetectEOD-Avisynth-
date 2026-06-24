@@ -1,0 +1,12 @@
+# Core (scenes_review.py)
+numpy
+Pillow
+av                 # PyAV — not strictly required (frames go through the AviSynth C API),
+                   # kept for environments that fall back to it
+
+# Vector detector (fade_lora.py)
+torch              # for RTX 50xx (Blackwell, sm_120) install the cu128 build, see README
+torchvision        # pulled in by the DINOv2 torch.hub entry point
+
+# Optional
+# windnd           # drag-and-drop of files onto the window (Windows)

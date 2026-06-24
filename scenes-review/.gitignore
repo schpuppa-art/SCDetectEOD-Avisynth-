@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Embedding cache written next to the .avs source
+*.emb.npz
+*.emb.npz.tmp
+
+# AvsCApiReader temporary wrapper scripts
+*._capi_wrapper.avs
+
+# scratch
+*.tmp
+*.log
